@@ -559,7 +559,8 @@ main.page {
 
 .experience-list summary::after {
   content: "+";
-  font-size: 1.25rem;
+  font-size: 1.4rem;
+  font-weight: 300;
   line-height: 1;
   color: var(--muted);
 }
@@ -597,7 +598,7 @@ main.page {
 .contact-form input,
 .contact-form textarea {
   width: 100%;
-  border: 1px solid var(--line);
+  border: 2px solid var(--line);
   background: #fff;
   padding: 0.75rem 0.85rem;
   font: inherit;
