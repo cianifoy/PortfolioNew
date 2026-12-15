@@ -5,9 +5,9 @@
   --muted: #555555;
   --paper: #ffffff;
   --line: #e8e8e8;
-  --page-inline: clamp(3rem, 14vw, 13rem);
+  --page-inline: clamp(4rem, 16vw, 15rem);
   /* Matches .logo img height; woven PNG content starts ~87px in on a 1024-tall asset */
-  --logo-height: clamp(4.25rem, 9.5vw, 6.75rem);
+  --logo-height: clamp(3.75rem, 8.3vw, 5.9rem);
   --logo-content-inset-inline: calc(var(--logo-height) * 87 / 1024);
   --font-display: "Didot", "Bodoni Moda", "Bodoni MT", "Times New Roman", serif;
   --font-body: "Outfit", sans-serif;
@@ -220,9 +220,9 @@ body:has(.hero-intro) .site-header {
 
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: clamp(1.5rem, 3vw, 2.5rem) clamp(1rem, 3%, 1.75rem);
-  padding: clamp(2rem, 5vw, 3.5rem) var(--page-inline) clamp(3rem, 6vw, 5rem);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.5rem, 2.75vw, 2.25rem) clamp(0.75rem, 2%, 1.25rem);
+  padding: clamp(1.25rem, 3vw, 2rem) var(--page-inline) clamp(2.5rem, 5vw, 4rem);
 }
 
 .project {
@@ -231,6 +231,7 @@ body:has(.hero-intro) .site-header {
   align-items: center;
   gap: 0.75rem;
   text-align: center;
+  min-width: 0;
   opacity: 0;
   transform: translateY(14px);
   animation: rise 0.65s ease forwards;
@@ -290,9 +291,10 @@ body:has(.hero-intro) .site-header {
 
 .project-title {
   font-family: var(--font-case);
-  font-size: 1.1rem;
-  font-weight: 200;
-  letter-spacing: 0.06em;
+  font-size: clamp(0.85rem, 1.1vw, 1rem);
+  font-weight: 300;
+  letter-spacing: 0.05em;
+  line-height: 1.35;
   color: var(--ink);
 }
 
@@ -1621,11 +1623,11 @@ main.page {
 @media (max-width: 560px) {
   .project-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1.25rem 0.75rem;
+    gap: 1.75rem 0.75rem;
   }
 
   .project {
-    gap: 0.5rem;
+    gap: 0.75rem;
   }
 
   .project-title {
