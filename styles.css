@@ -1620,10 +1620,16 @@ main.page {
   }
 }
 
+@media (max-width: 700px) {
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (max-width: 560px) {
   .project-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1.75rem 0.75rem;
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
   }
 
   .project {
